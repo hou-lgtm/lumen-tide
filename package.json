@@ -1,0 +1,21 @@
+{
+  "name": "lumen-tide",
+  "version": "0.1.2",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.cjs",
+    "test": "node --test tests/rules.test.mjs",
+    "balance": "node tests/simulate.mjs",
+    "smoke": "node tests/browser.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.66.0",
+    "qrcode": "1.5.4"
+  }
+}
